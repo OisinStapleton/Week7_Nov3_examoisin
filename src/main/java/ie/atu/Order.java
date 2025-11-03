@@ -5,10 +5,17 @@ public class Order {
     String orderID;
     String productName;
 
-public Order(String customerName){
+    public Order(String customerName) {
 
+        this.customerName = customerName;
+    }
 
+    public String getCustomerName() {
+        return customerName;
+    }
+
+    public void SetcustomerName() {
+        this.customerName = customerName;
+    }
 }
 
-public getcustomerName()
-}
