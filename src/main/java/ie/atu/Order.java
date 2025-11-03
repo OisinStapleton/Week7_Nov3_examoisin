@@ -5,40 +5,35 @@ public class Order {
     String orderID;
     String productName;
 
-    public Order(String customerName) {
+    Double totalPrice;
 
-        this.customerName = customerName;
-    }
+    private double price;
 
-    public Order (String orderID){
-        this.orderID;
-    }
+    private double quantity;
 
-    public Order (String productName){
-        this.productName;
-    }
+
 
     public String getCustomerName() {
-        return customerName;
+        return customerName = customerName;
     }
 
-    public getOrderID(){
+    public String getOrderID(){
         return orderID;
     }
 
-    public getproductName(){
+    public String getproductName(){
         return productName;
     }
 
-    public void SetcustomerName() {
+    public void SetcustomerName(String customerName) {
         this.customerName = customerName;
     }
 
-    public void SetOrderID(){
+    public void SetOrderID(String orderID){
         this.orderID = orderID;
     }
 
-    public void SetproductName(){
+    public void SetproductName(String productName){
         this.productName = productName;
     }
 }
